@@ -79,6 +79,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [OTP](https://github.com/gri-gus/otp-streamdeck-plugin) - Generate one-time passwords like an authenticator app.
 - [Stopwatch](https://github.com/gabe565/streamdeck-stopwatch) - Start, stop, and reset a stopwatch on a key.
 - [Jira](https://github.com/mediabounds/streamdeck-jira) - Surface Jira issues, Confluence content, and JSM alerts.
+- [StageDeck](https://github.com/srdjankotarlic/stagedeck) - Start and close PowerPoint and PDF presentations on assigned displays, one key per deck, with a ready 32-key XL profile.
 
 ## Plugins for Home and Network Automation
 
