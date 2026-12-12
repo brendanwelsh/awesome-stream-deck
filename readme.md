@@ -142,6 +142,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [ideckia](https://github.com/ideckia/ideckia) - Cross-platform server that turns phones and browsers into a deck.
 - [SuperConductor](https://github.com/SuperFlyTV/SuperConductor) - Playout client that controls CasparCG, ATEM, OBS, vMix, OSC, and more.
 - [Touch Portal](https://www.touch-portal.com/) - Macro-deck app for Android, iOS, and desktop with a large plugin library.
+- [Pocket Deck](https://github.com/AlexMC/pocket-deck) - Show your profiles in a floating window and run their plugins while the deck isn't connected, on macOS.
 
 ## Hardware and DIY
 
