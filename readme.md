@@ -79,6 +79,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [OTP](https://github.com/gri-gus/otp-streamdeck-plugin) - Generate one-time passwords like an authenticator app.
 - [Stopwatch](https://github.com/gabe565/streamdeck-stopwatch) - Start, stop, and reset a stopwatch on a key.
 - [Jira](https://github.com/mediabounds/streamdeck-jira) - Surface Jira issues, Confluence content, and JSM alerts.
+- [Rex Deck](https://github.com/AlexMC/rex-deck) - Pin the coding agents running in the Rex terminal to keys, see their state, and go through the ones waiting on you on macOS.
 
 ## Plugins for Home and Network Automation
 
