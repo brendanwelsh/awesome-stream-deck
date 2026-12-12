@@ -100,6 +100,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [Stock Ticker](https://github.com/shayne/stock-ticker-stream-deck-plugin) - Display live stock prices on a key.
 - [Nightscout](https://github.com/gabe565/streamdeck-nightscout) - Display live blood-glucose readings from a Nightscout server.
 - [TeslaFi](https://github.com/f00d4tehg0dz/Teslafi-Status-Plugin-for-Eglato-Streamdeck) - Show live Tesla vehicle stats via TeslaFi or TeslaMate.
+- [Print Deck](https://github.com/AlexMC/print-deck) - Monitor and control Bambu Lab printers over the local network, with AMS spools, temperatures, camera, and alerts on macOS.
 
 ## Plugins for Gaming and Simulation
 
