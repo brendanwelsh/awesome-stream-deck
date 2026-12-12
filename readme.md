@@ -127,6 +127,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [StreamDeckCore](https://github.com/VVEIRD/StreamDeckCore) - Java implementation for the device.
 - [DeckSurf SDK](https://github.com/dend/decksurf-sdk) - .NET SDK for programming devices without the Elgato app.
 - [sdpi-components](https://github.com/GeekyEggo/sdpi-components) - Web components that simplify building plugin property inspectors.
+- [deck-attention](https://github.com/AlexMC/deck-attention) - Local bus and TypeScript library through which plugins, and anything else on a Mac, show what needs attention in each other's profiles.
 
 ## Open-Source Software and Alternatives
 
