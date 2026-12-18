@@ -79,6 +79,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [OTP](https://github.com/gri-gus/otp-streamdeck-plugin) - Generate one-time passwords like an authenticator app.
 - [Stopwatch](https://github.com/gabe565/streamdeck-stopwatch) - Start, stop, and reset a stopwatch on a key.
 - [Jira](https://github.com/mediabounds/streamdeck-jira) - Surface Jira issues, Confluence content, and JSM alerts.
+- [PC Control](https://github.com/OnkelHomie/pc-control) - Pin windows, set opacity and click-through, switch virtual desktops, stay awake, eject drives, update apps, and restore saved window layouts on Windows.
 
 ## Plugins for Home and Network Automation
 
