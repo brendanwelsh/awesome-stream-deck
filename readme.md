@@ -45,6 +45,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [Meld Studio](https://github.com/MeldStudio/streamdeck) - Official plugin to control scenes and audio in Meld Studio.
 - [vMix](https://github.com/FlowingSPDG/streamdeck-vmix-plugin) - Control vMix inputs, overlays, and transitions.
 - [Meme Box](https://github.com/negue/meme-box) - Manage and trigger media as OBS browser sources from your keys.
+- [Cipher OBS Lite](https://srdjankotarlic.github.io/stream-deck-mega-pack/obs/) - Cue a scene in OBS Studio Mode and take it to Program with a separate key.
 
 ## Plugins for Audio and Music
 
