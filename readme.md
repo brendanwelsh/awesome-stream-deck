@@ -163,6 +163,7 @@ The [Stream Deck](https://www.elgato.com/us/en/p/stream-deck) is a programmable 
 - [Plugin Environment Overview](https://docs.elgato.com/streamdeck/sdk/introduction/plugin-environment/) - How plugins run and communicate with the app.
 - [Best Plugins for Streaming](https://www.elgato.com/us/en/explorer/products/stream-deck/stream-deck-plugins-for-streaming/) - Elgato's curated guide to streaming plugins.
 - [Best Plugins for Productivity](https://www.elgato.com/us/en/explorer/products/stream-deck/best-stream-deck-plugins-for-productivity/) - Elgato's curated guide to productivity plugins.
+- [Apple Music for Windows](https://streamdeck.sh/guides/control-apple-music-from-stream-deck) - Set up playback keys and a volume dial with interactive demos of two paid plugins.
 
 ## Community
 
